@@ -1,0 +1,9 @@
+rooms:
+  room_16:
+    center:
+    - 0.18
+    - 0.09
+  room_8:
+    center:
+    - -0.82
+    - -0.31
